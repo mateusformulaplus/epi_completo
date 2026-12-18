@@ -1,0 +1,6 @@
+{
+  "name": "formulaepi-frontend",
+  "description": "Sistema completo para gerenciamento de estoque de Equipamentos de Proteção Individual (EPIs), com controle de acessos, movimentações, estoque mínimo, alertas, notificações por e-mail e relatórios em PDF/Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
